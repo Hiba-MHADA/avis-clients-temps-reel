@@ -1,0 +1,5 @@
+confluent-kafka
+vaderSentiment
+streamlit
+streamlit-autorefresh
+pandas
